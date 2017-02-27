@@ -7,7 +7,7 @@ Make sure you have `bwa` installed on your computer. If not, the easiest way (in
     /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
     brew install bwa
 
-If you dont want to install `homebrew` feel free to follow the download and install `bwa` using the instructions [here](https://github.com/lh3/bwa).
+If you don't want to install `homebrew` feel free to download and install `bwa` using the instructions [here](https://github.com/lh3/bwa).
 
 You should have the latest version of R installed (go [here](https://www.r-project.org/) if you don't).
 Open an R session and enter the following command to install the packages `rJava` and `MultinomialCI`:
@@ -15,7 +15,7 @@ Open an R session and enter the following command to install the packages `rJava
     install.packages("rJava")
     install.packages("MultinomialCI")
 
-After you have done this run the following line:  
+After you have done this, run the following line:  
 
     .Library
  
@@ -25,9 +25,9 @@ The line returned from this is the directory that your R packages get installed 
 
 You should now have something that looks like
 
-    /Library/Frameworks/R.framework/Resources/library/rJava/libs/
+    /Library/Frameworks/R.framework/Resources/library/rJava/jri
 
-This is the path to your JRI library. After this, you also need to copy down the path to your installation of R. This can be found by running the following command in the R terminal:
+This is the path to your JRI library. After this, you also need to copy the path to your installation of R. This can be found by running the following command in the R terminal:
 
     R.home()
 
